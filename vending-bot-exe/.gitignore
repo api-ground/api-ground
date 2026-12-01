@@ -1,0 +1,35 @@
+# 실행 파일 / 사용자 데이터
+dist/
+build/work/
+*.exe
+selftest-report.txt
+
+# 로컬 설정 · 비밀 정보
+host.json
+host.json.*
+.env
+.env.*
+!**/.env.example
+
+# 봇 데이터 · 로그 · 백업
+data/
+logs/
+backups/
+*.log
+*.db
+*.db-wal
+*.db-shm
+
+# 파이썬
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 편집기 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
